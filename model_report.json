@@ -1,0 +1,19 @@
+{
+    "project": "GPT From Scratch",
+    "architecture": "Decoder-only Transformer",
+    "framework": "PyTorch",
+    "tokenizer": "Byte Pair Encoding",
+    "dataset": "Tiny Shakespeare",
+    "training_steps": 2999,
+    "best_validation_loss": 3.8595011234283447,
+    "validation_perplexity": 47.44,
+    "device_used": "cuda",
+    "model_configuration": {
+        "vocab_size": 1000,
+        "embedding_dim": 128,
+        "num_heads": 4,
+        "num_layers": 4,
+        "block_size": 128,
+        "dropout": 0.1
+    }
+}
