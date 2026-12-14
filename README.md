@@ -1,5 +1,7 @@
 # GPT From Scratch – Decoder-Only Transformer
 
+https://gpt-from-scratch-tg7ypkp7edfswsmqtfvfvq.streamlit.app/
+
 An educational GPT-style language model built from scratch using Python and PyTorch.
 
 ## Project Overview
